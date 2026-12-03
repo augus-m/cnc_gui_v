@@ -1,4 +1,4 @@
-# CNC IDE — Liquid Glass
+# CNC  — Liquid Glass
 
 Firmware y software para CNC. Perfil de estudiante, nada serio.
 
